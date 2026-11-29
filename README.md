@@ -2,6 +2,7 @@
 
 <!-- verification-workflow-badges -->
 [![Repository verification](https://github.com/DannyExperiments/metric-independent-expansiveness-coproducts/actions/workflows/verify.yml/badge.svg)](https://github.com/DannyExperiments/metric-independent-expansiveness-coproducts/actions/workflows/verify.yml) [![Finite diagnostic](https://github.com/DannyExperiments/metric-independent-expansiveness-coproducts/actions/workflows/diagnostics.yml/badge.svg)](https://github.com/DannyExperiments/metric-independent-expansiveness-coproducts/actions/workflows/diagnostics.yml) [![Partial Lean check](https://github.com/DannyExperiments/metric-independent-expansiveness-coproducts/actions/workflows/lean.yml/badge.svg)](https://github.com/DannyExperiments/metric-independent-expansiveness-coproducts/actions/workflows/lean.yml) [![PDF build](https://github.com/DannyExperiments/metric-independent-expansiveness-coproducts/actions/workflows/pdf.yml/badge.svg)](https://github.com/DannyExperiments/metric-independent-expansiveness-coproducts/actions/workflows/pdf.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24649953.svg)](https://doi.org/10.5281/zenodo.24649953)
 <!-- /verification-workflow-badges -->
 
 Finite coproducts of metrizable metric-independently expansive actions are metric-independently expansive.
