@@ -1,0 +1,5 @@
+Lean (version 4.30.0, arm64-apple-darwin24.6.0, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+ℹ [2/3] Built Orbit (326ms)
+info: Orbit.lean:30:0: 'Orbit.coordinate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Orbit.lean:31:0: 'Orbit.low_height_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).

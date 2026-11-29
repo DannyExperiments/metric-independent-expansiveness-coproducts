@@ -1,0 +1,122 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{9}{9}{8}{8}
+\DeclareMathSizes{8}{8}{8}{7}
+\title[Metric independence under finite coproducts]{Metric-independent expansiveness under finite coproducts}
+\begin{document}
+\begin{abstract}
+We prove that finite coproducts preserve metric-independent
+expansiveness for group actions on metrizable spaces.
+A compatible metric constructed from a positive continuous function
+provides the uniform separation of the summands.
+\end{abstract}
+\maketitle
+
+\section{Statement}
+Let $G$ act on a metrizable space $X$. For a compatible metric $d$,
+expansiveness means that there is $c>0$ such that for distinct $x,y$
+one has $d(gx,gy)>c$ for some $g\in G$. The action is
+metric-independently expansive if this holds for every compatible
+metric. Ferrari asks in Question~7.0.4 of his dissertation~\cite{ferrari}
+whether this property survives finite coproducts.
+
+\begin{theorem}
+The coproduct of any finite family of metrizable
+metric-independently expansive actions of the same group is
+metric-independently expansive.
+\end{theorem}
+
+\begin{lemma}
+If an action on a metrizable space $X$ is metric-independently
+expansive and $f:X\to(0,\infty)$ is continuous, there exists
+$\epsilon>0$ such that each orbit meets $\{f>\epsilon\}$.
+\end{lemma}
+\begin{proof}
+The empty case is vacuous. Choose a compatible metric $d_0\le 1$ and
+write $e(x)=(d_0(x,z))_{z\in X}$. This gives an isometric embedding
+into $\ell^\infty(X)$: the triangle inequality gives the upper bound,
+and the coordinate $z=x$ gives equality. Use the embedding
+\[
+       F(x)=(f(x),f(x)e(x))
+       \quad\text{into }\mathbb R\oplus_\infty\ell^\infty(X).
+\]
+Both components are continuous. The first component recovers $f(x)$,
+and division by this positive value recovers $e(x)$ continuously
+in the sup norm. Hence the induced distance
+$D(x,y)=\|F(x)-F(y)\|_\infty$ is compatible. Each component of $F(x)$
+lies between zero and $f(x)$, so
+\[
+       D(x,y)\le \max\{f(x),f(y)\}.
+\]
+Choose an expansive constant $c$ for $D$. The set
+$A=\{x:f(gx)\le c\text{ for all }g\in G\}$ has at most one element,
+since any two points in it would have distance at most $c$ under
+all common translates. When $A$ is empty take $\epsilon=c$. When
+$A=\{a\}$ take $\epsilon=\min\{c,f(a)/2\}$. The identity translate
+works for $a$, and each point outside $A$ has a translate of height
+strictly greater than $c$.
+\end{proof}
+
+\begin{proof}[Proof of the theorem]
+For two nonempty summands $X,Y$, fix any compatible metric $d$ on
+$X\sqcup Y$. The restrictions give expansive constants for pairs
+from the same summand. On $X$ use $f(x)=d(x,Y)$, which is
+$1$-Lipschitz and positive since $Y$ is closed. The lemma gives
+$\epsilon>0$ independent of $x$. For a mixed pair $x,y$, choose
+$g$ with $f(gx)>\epsilon$. Invariance of $Y$ gives
+$d(gx,gy)\ge d(gx,Y)>\epsilon$. The minimum of $\epsilon$ and the
+two within-summand constants works for the whole coproduct.
+Induction gives the finite claim, omitting any empty summands.
+\end{proof}
+
+\clearpage
+\section{Consequences}
+The mixed-pair argument applies to disjoint invariant subsets $X,Y$
+of a metrizable ambient action when $X$ is metric-independently
+expansive and $Y$ is closed and nonempty. In particular, an extension
+by one invariant point is metric-independently expansive whenever
+the extension is metrizable.
+
+The orbit lemma is equivalent to the following statement: an increasing
+countable open cover $(U_n)$ of $X$ has one member that meets every
+orbit. In the forward direction, apply the lemma to the continuous
+positive function obtained by summing $2^{-n}$ times the distance to
+$X\setminus U_n$, truncated at one and taken as one if that complement
+is empty. Outside $U_n$ the first $n$ terms vanish and the sum is at most
+$2^{-n}$. For the converse, use the cover $\{f>1/n\}$.
+
+For infinitely many nonempty invariant summands, choose countably
+many and assign height $1/n$ on the $n$th chosen summand, and height
+one on the rest. This is continuous, and some orbit misses each
+positive threshold. Thus the coproduct fails the property.
+
+The hypotheses allow nonlocally compact spaces. The discrete group
+of increasing rational affine maps acts on $\mathbb Q$, sending every
+ordered increasing pair to $(0,1)$, which proves expansiveness for
+each compatible metric. For an example outside the $\sigma$-compact
+class as well, use the discrete group of invertible bounded affine
+maps on an infinite-dimensional separable real Hilbert space.
+It acts transitively on distinct ordered pairs by translation,
+rotation and positive scaling. Compact sets there have empty interior,
+and the space is Baire.
+
+Artigue and Ferrari~\cite{artigue} establish the coproduct result on
+locally compact, $\sigma$-compact metrizable spaces using cocompact
+expansiveness. The height-controlled metric extends the separation
+argument to arbitrary metrizable spaces.
+
+\medskip
+\noindent\textbf{Research disclosure.}
+DannyExperiments directed the work. AI systems assisted with development, internal review,
+manuscript preparation, and companion checks. The manuscript has undergone internal review.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

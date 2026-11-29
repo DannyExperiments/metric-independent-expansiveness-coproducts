@@ -1,0 +1,95 @@
+{
+  "title": "One constant separates all mixed pairs",
+  "stages": [
+    {
+      "heading": "An arbitrary compatible metric",
+      "cards": [
+        [
+          "First summand",
+          "x in X"
+        ],
+        [
+          "Other summand",
+          "Y is closed"
+        ],
+        [
+          "Positive height",
+          "f(x) = d(x,Y)"
+        ]
+      ],
+      "note": "Each point has positive distance from the other summand. The individual distances may approach zero."
+    },
+    {
+      "heading": "Build a height-controlled metric",
+      "cards": [
+        [
+          "Embed",
+          "e(x) records bounded distances"
+        ],
+        [
+          "Weight",
+          "F(x) = (f(x), f(x)e(x))"
+        ],
+        [
+          "Bound",
+          "D(x,y) ≤ max(f(x),f(y))"
+        ]
+      ],
+      "note": "The first coordinate recovers the positive weight, so normalizing the others recovers the original embedding."
+    },
+    {
+      "heading": "Turn expansivity into an orbit threshold",
+      "cards": [
+        [
+          "Two low orbits",
+          "All heights at most c"
+        ],
+        [
+          "Compare translates",
+          "D(gx,gy) ≤ c for every g"
+        ],
+        [
+          "Expansivity",
+          "At most one low point"
+        ]
+      ],
+      "note": "If there is one low point, reduce the threshold below its positive identity height. Now every orbit meets the higher-height region."
+    },
+    {
+      "heading": "Separate every mixed pair",
+      "cards": [
+        [
+          "Starting pair",
+          "x in X and y in Y"
+        ],
+        [
+          "Translate",
+          "Choose g with f(gx) > ε"
+        ],
+        [
+          "Mixed distance",
+          "gy in Y, so d(gx,gy) > ε"
+        ]
+      ],
+      "note": "The same ε works for every starting pair. Take its minimum with the within-summand expansive constants."
+    },
+    {
+      "heading": "Why finite matters",
+      "cards": [
+        [
+          "Infinite coproduct",
+          "Choose countably many invariant summands"
+        ],
+        [
+          "Assign heights",
+          "f = 1/n on summand n"
+        ],
+        [
+          "No threshold",
+          "Some entire orbit stays below any ε"
+        ]
+      ],
+      "note": "The uniform orbit threshold cannot hold when infinitely many summands are nonempty."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "A positive weight controls a compatible metric",
+  "caption": "This finite example plots three weighted distance-coordinate images, using the two end points as landmarks. Each coordinate lies between zero and the first coordinate f(x). In the general proof all points may serve as landmarks.",
+  "points": [
+    [
+      "x1",
+      0.2,
+      0,
+      0.14
+    ],
+    [
+      "x2",
+      0.7,
+      0.21,
+      0.28
+    ],
+    [
+      "x3",
+      1,
+      0.7,
+      0
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "axes": [
+    "weight f",
+    "f × distance to x₁",
+    "f × distance to x₃"
+  ],
+  "note": "The input positions are .15, .45, .85 with weights .2, .7, 1. Lines link the three images only for comparison.",
+  "problem": "Q3635",
+  "legend": [
+    "Weighted metric coordinates"
+  ],
+  "arrows": false,
+  "edgeGroups": [
+    0,
+    0,
+    0
+  ],
+  "pointGroups": [
+    0,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,1 @@
+37567 exact pair checks and 356343 triangle checks
